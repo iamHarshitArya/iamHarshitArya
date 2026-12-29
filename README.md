@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Harshit%20Arya&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=AI%20Engineer%20%7C%20RAG%20%C2%B7%20LLMs%20%C2%B7%20Backend%20Systems&descAlignY=58&descSize=18" alt="Harshit Arya, AI Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Harshit%20Arya&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=AI%20Engineer%20%7C%20RAG%20%C2%B7%20LLMs&descAlignY=58&descSize=18" alt="Harshit Arya, AI Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=I+build+RAG+systems+that+answer+from+real+documents;LLM+apps+with+FastAPI+and+vector+search;Backed+by+Java+%2B+Spring+Boot+engineering" alt="What I build" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=I+build+RAG+systems+that+answer+from+real+documents;LLM+apps+with+FastAPI+and+vector+search" alt="What I build" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-harshitarya.me-36BCF7?style=for-the-badge)](https://harshitarya.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-harshitarya.in-36BCF7?style=for-the-badge)](https://harshitarya.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harshitarya7-0A66C2?style=for-the-badge)](https://linkedin.com/in/harshitarya7)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshitsingh0257@gmail.com)
 
@@ -23,7 +23,7 @@ class HarshitArya:
     role       = "AI Engineer"
     selected   = "AI Engineer, TechM Digital Catalyst"
     education  = "B.E./B.Tech CSE, Chandigarh University (2027)"
-    building   = ["RAG pipelines", "LLM applications", "scalable backends"]
+    building   = ["RAG pipelines", "LLM applications", "scalable AI apps"]
     exploring  = ["Agentic AI", "Deep Learning", "PyTorch"]
     also       = ["Freelance developer", "600+ DSA problems on LeetCode"]
     open_to    = ["Open source", "Hackathons"]
@@ -73,10 +73,10 @@ flowchart LR
 </tr>
 </table>
 
-### 🚌 GoBusly: Backend Engineering at Work
+### 🚌 GoBusly
 Bus booking and payment platform with **Redis TTL seat locking**, Razorpay payments, JWT auth and role-based access, containerized with Docker and deployed on AWS EC2.
 
-`Java` `Spring Boot` `MongoDB` `Redis` `AWS`
+`Java` `MongoDB` `Redis` `AWS`
 
 ## 🛠️ Tech Stack
 
@@ -90,10 +90,10 @@ Bus booking and payment platform with **Redis TTL seat locking**, Razorpay payme
 ![Vector Search](https://img.shields.io/badge/Vector_Search-005F73?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=flat-square)
 
-**Languages, Backend, Frontend, Data and DevOps**
+**Languages, Frameworks, Frontend, Data and DevOps**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,pytorch,fastapi,spring,nodejs,express&perline=9" alt="Python, Java, JavaScript, C, PyTorch, FastAPI, Spring Boot, Node.js, Express" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,pytorch,fastapi,nodejs,express&perline=9" alt="Python, Java, JavaScript, C, PyTorch, FastAPI, Node.js, Express" />
   <br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,mongodb,mysql,redis,sqlite,aws&perline=9" alt="React, Next.js, Tailwind, PostgreSQL, MongoDB, MySQL, Redis, SQLite, AWS" />
   <br/>
