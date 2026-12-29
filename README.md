@@ -12,6 +12,10 @@
 
 ---
 
+<div align="center">
+  <img width="100%" src="./portrait.svg" alt="ASCII portrait of Harshit Arya with profile summary" />
+</div>
+
 ## 🧠 About Me
 
 ```python
